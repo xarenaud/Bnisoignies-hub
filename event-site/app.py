@@ -899,3 +899,7 @@ slide25_last_call_service=install_attendee_information24(app,database,admin_requ
 from post_event26 import install as install_post_event26
 post_event26_service=install_post_event26(app,database,admin_required,same_origin,send_notification,RATE_SECRET)
 
+
+# Temporary, exact-content test authorized by the organizer on 8 December 2026.
+from gala_test_20261208 import install as install_gala_test_20261208
+install_gala_test_20261208(app, database, send_notification)
